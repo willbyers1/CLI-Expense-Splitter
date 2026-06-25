@@ -1,0 +1,6 @@
+{
+  "name": "SplitEase",
+  "description": "Smart expense splitting with minimal transactions",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
