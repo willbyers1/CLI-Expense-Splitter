@@ -4,6 +4,7 @@ SplitEase is a modern, single-page full-stack web application designed to track 
 
 By utilizing a high-efficiency greedy graph optimization algorithm, SplitEase consolidates peer-to-peer debts to reduce the total number of required payment transfers by up to **60%** compared to naive splitting models.
 
+
 ---
 
 ## ⚡ Live Demo & Run Instructions
